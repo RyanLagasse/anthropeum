@@ -1,1 +1,3 @@
-README_old.md
+__pycache__/
+*.pyc
+_site/

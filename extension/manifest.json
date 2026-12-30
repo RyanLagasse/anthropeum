@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Anthropeum score capture",
+  "version": "4.0.0",
+  "description": "Read your score, round statistics, guesses and museum links from your completed Anthropeum scoreboard when you submit a score.",
+  "permissions": [
+    "scripting", "activeTab", "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://anthropeum.com/*"
+  ],
+  "optional_host_permissions": ["https://*.github.io/*"],
+  "action": {"default_popup": "connect.html"}
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archive · Anthropeum</title>
+<link rel="stylesheet" href="assets/css/theme.css?v=051ed3b592">
+<script src="assets/js/shared/updates.js?v=d07f7b4bc5"></script>
+<script src="assets/js/shared/preferences.js?v=14ee18464c"></script>
+<link rel="stylesheet" href="assets/css/archive.css?v=011ae49610">
+<link rel="stylesheet" href="assets/css/study.css">
+<header class="page-heading"><h1>Archive</h1>
+<nav class="main-tabs" aria-label="Main"><a class="pill" href="index.html">Scores</a><a id="archive-tab" class="pill active" aria-current="page" href="#archive">Archive</a><a id="study-tab" class="pill" href="#study">Study</a></nav></header>
+<div class="line archive-info"><div><p id="note" role="status">Reading the archive…</p></div><div class="tools"><button id="reveal" hidden>Show today’s collection</button><a href="collection.html" id="gallery">Browse your gallery ↗</a></div></div>
+<main hidden>
+<div class="box">
+<div class="filters">
+<label for="mode">View</label>
+<select id="mode"><option value="">Overall</option><option value="day">Game date</option><option value="medium">Medium</option><option value="type">Type</option></select>
+<select id="filter-value" aria-label="Filter value" hidden></select>
+</div>
+<div class="tools" id="dates"><strong id="years"></strong><div id="timeline"><input type="range" id="start" aria-label="Earliest year"><input type="range" id="end" aria-label="Latest year"></div><button id="reset">Reset filters</button></div>
+</div>
+<div id="study-content" hidden></div>
+<div id="archive-content">
+<div class="kpis" id="totals"></div>
+<section><div class="line"><h2>Geography</h2><div class="tools">
+<select aria-label="Map layer" id="layer"><option>Location score</option><option id="routes" hidden>My guesses</option><option>Frequency</option><option>Artifact pins</option><option>Blind spots</option><option>Unexplored</option></select>
+<select id="level" aria-label="Geographic detail"><option>Regions</option><option>Countries</option></select>
+</div></div>
+<div class="mapgrid"><div id="frame"><svg id="map" aria-label="Interactive world map"></svg>
+<div id="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="home" title="Reset zoom" aria-label="Reset zoom">&#8634;</button></div><small id="tip"></small></div>
+<aside><div class="line"><h3 id="scope">All locations</h3><button id="clear">Clear</button></div><div id="rank"></div><small id="coverage"></small></aside></div>
+<div class="line"><small id="legend"></small><small>Click regions to filter &middot; Scroll or pinch to zoom</small></div>
+<details><summary>How locations are assigned</summary><p>Shaded territories follow the location score color and use simplified game boundaries. Older games may lack outlines. Dotted lines connect misses to the game boundary when saved. Hollow diamonds use the recorded distance and an estimated direction toward the territory. Correct guesses stand alone. Overview pins estimate countries or cultural areas using game labels and museum records. Borders come from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p></details>
+</section>
+<div class="tabs" id="views"></div>
+<section id="panel"></section>
+</div></main>
+<script src="assets/js/shared/formatting.js"></script>
+<script src="tracker.js"></script>
+<script src="assets/js/shared/data.js?v=f7c55951c8"></script>
+<script src="assets/js/vendor/world.js"></script>
+<script src="assets/js/shared/scoring.js"></script>
+<script src="assets/js/archive/geography.js"></script>
+<script src="assets/js/archive/museums.js"></script>
+<script src="assets/js/archive/filters.js"></script>
+<script src="assets/js/archive/map.js"></script>
+<script src="assets/js/archive/analytics.js"></script>
+<script src="assets/js/archive/study.js"></script>
+<script src="assets/js/archive/archive.js?v=0c219c3234"></script>
+<script src="assets/js/shared/navigation.js"></script>
+</html>
