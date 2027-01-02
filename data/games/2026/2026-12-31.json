@@ -6,5 +6,246 @@
   "tiles": "GBBBGBBYGY",
   "scorecard": "Anthropeum.com · Dec 31 2026\n🟩🟦🟦🟦🟩🟦🟦🟨🟩🟨\n81,886 · top 17% of players today",
   "vsAverage": null,
-  "rounds": []
+  "rounds": [
+    {
+      "round": 1,
+      "url": "https://www.metmuseum.org/art/collection/search/249223",
+      "museum": "met",
+      "museumId": 249223,
+      "score": 6219,
+      "locationScore": 1915,
+      "timeScore": 4304,
+      "distanceKm": 1919.9286923171744,
+      "yearError": 150,
+      "guess": {
+        "lat": 35.26919084966791,
+        "lng": 36.06349416017008,
+        "year": -250
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Etruscan and Picene Italy",
+        "culture": "Etruscan",
+        "inside": false,
+        "beginYear": -599,
+        "endYear": -400
+      }
+    },
+    {
+      "round": 2,
+      "url": "https://www.metmuseum.org/art/collection/search/448477",
+      "museum": "met",
+      "museumId": 448477,
+      "score": 10000,
+      "locationScore": 5000,
+      "timeScore": 5000,
+      "distanceKm": 0,
+      "yearError": 0,
+      "guess": {
+        "lat": 31.530616870684057,
+        "lng": 74.35336147154678,
+        "year": 1500
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Mughal Empire",
+        "culture": "India",
+        "inside": true,
+        "beginYear": 1700,
+        "endYear": 1725
+      }
+    },
+    {
+      "round": 3,
+      "url": "https://www.metmuseum.org/art/collection/search/245585",
+      "museum": "met",
+      "museumId": 245585,
+      "score": 10000,
+      "locationScore": 5000,
+      "timeScore": 5000,
+      "distanceKm": 0,
+      "yearError": 0,
+      "guess": {
+        "lat": 41.05704656394826,
+        "lng": 15.286651876693128,
+        "year": 0
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Roman Empire",
+        "culture": "Roman",
+        "inside": true,
+        "beginYear": 100,
+        "endYear": 199
+      }
+    },
+    {
+      "round": 4,
+      "url": "https://www.metmuseum.org/art/collection/search/196480",
+      "museum": "met",
+      "museumId": 196480,
+      "score": 10000,
+      "locationScore": 5000,
+      "timeScore": 5000,
+      "distanceKm": 0,
+      "yearError": 0,
+      "guess": {
+        "lat": 48.867818856784936,
+        "lng": 2.223579885201758,
+        "year": 1750
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "France",
+        "culture": "French",
+        "inside": true,
+        "beginYear": 1879,
+        "endYear": 1920
+      }
+    },
+    {
+      "round": 5,
+      "url": "https://www.metmuseum.org/art/collection/search/451443",
+      "museum": "met",
+      "museumId": 451443,
+      "score": 8220,
+      "locationScore": 4951,
+      "timeScore": 3269,
+      "distanceKm": 19.583897317919057,
+      "yearError": 425,
+      "guess": {
+        "lat": 36.201334670714886,
+        "lng": 36.46921827822936,
+        "year": 625
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Mamluke Sultanate",
+        "culture": "Syria",
+        "inside": false,
+        "beginYear": 1300,
+        "endYear": 1325
+      }
+    },
+    {
+      "round": 6,
+      "url": "https://www.metmuseum.org/art/collection/search/49301",
+      "museum": "met",
+      "museumId": 49301,
+      "score": 9748,
+      "locationScore": 4997,
+      "timeScore": 4751,
+      "distanceKm": 1.2004708630653818,
+      "yearError": 51,
+      "guess": {
+        "lat": 34.25580490856909,
+        "lng": 131.12775021610287,
+        "year": 1750
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Tokugawa Shogunate",
+        "culture": "Japan",
+        "inside": false,
+        "beginYear": 1667,
+        "endYear": 1699
+      }
+    },
+    {
+      "round": 7,
+      "url": "https://www.metmuseum.org/art/collection/search/313251",
+      "museum": "met",
+      "museumId": 313251,
+      "score": 10000,
+      "locationScore": 5000,
+      "timeScore": 5000,
+      "distanceKm": 0,
+      "yearError": 0,
+      "guess": {
+        "lat": -11.97967512752551,
+        "lng": -77.08436472420449,
+        "year": 1375
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Inca Empire",
+        "culture": "Inca",
+        "inside": true,
+        "beginYear": 1400,
+        "endYear": 1533
+      }
+    },
+    {
+      "round": 8,
+      "url": "https://www.metmuseum.org/art/collection/search/451039",
+      "museum": "met",
+      "museumId": 451039,
+      "score": 5217,
+      "locationScore": 1323,
+      "timeScore": 3894,
+      "distanceKm": 2658.649370140141,
+      "yearError": 250,
+      "guess": {
+        "lat": 30.096022341578163,
+        "lng": 31.12290320941503,
+        "year": 500
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Caliphate of Córdoba",
+        "culture": "Spain",
+        "inside": false,
+        "beginYear": 1000,
+        "endYear": 1099
+      }
+    },
+    {
+      "round": 9,
+      "url": "https://www.metmuseum.org/art/collection/search/38530",
+      "museum": "met",
+      "museumId": 38530,
+      "score": 7391,
+      "locationScore": 2391,
+      "timeScore": 5000,
+      "distanceKm": 1475.1449012193507,
+      "yearError": 0,
+      "guess": {
+        "lat": 7.307615770812291,
+        "lng": 80.25106386515199,
+        "year": 875
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Palas",
+        "culture": "Bangladesh",
+        "inside": false,
+        "beginYear": 1100,
+        "endYear": 1199
+      }
+    },
+    {
+      "round": 10,
+      "url": "https://www.metmuseum.org/art/collection/search/65587",
+      "museum": "met",
+      "museumId": 65587,
+      "score": 5091,
+      "locationScore": 91,
+      "timeScore": 5000,
+      "distanceKm": 8021.777045845525,
+      "yearError": 0,
+      "guess": {
+        "lat": 40.09580995279424,
+        "lng": -0.9196047532407192,
+        "year": 1250
+      },
+      "vsAverage": null,
+      "answer": {
+        "polity": "Ming China",
+        "culture": "China",
+        "inside": false,
+        "beginYear": 1400,
+        "endYear": 1435
+      }
+    }
+  ]
 }
